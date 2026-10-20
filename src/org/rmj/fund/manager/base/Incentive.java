@@ -2659,7 +2659,7 @@ public class Incentive {
     private void createDetail() throws SQLException {
         RowSetMetaData meta = new RowSetMetaDataImpl();
 
-        meta.setColumnCount(11);
+        meta.setColumnCount(12);
 
         meta.setColumnName(1, "sTransNox");
         meta.setColumnLabel(1, "sTransNox");
