@@ -12,9 +12,6 @@
         <group name="CAS - Mac">
             <file>file:/D:/Guanzon/GMC%20SEG%20Folder%20-%20Java/fund-manager/src/org/rmj/fund/manager/base/Incentive.java</file>
         </group>
-        <group name="Incentive">
-            <file>file:/D:/Guanzon/GMC%20SEG%20Folder%20-%20Java/fund-manager/src/org/rmj/fund/manager/base/Incentive.java</file>
-        </group>
         <group name="integsys-main"/>
         <group name="LP Integsys">
             <file>file:/D:/GMC_SEG_Folder%20-%20Maven/Integsys/fund-manager/src/org/rmj/fund/manager/base/IncentiveReleaseNew.java</file>
@@ -32,5 +29,6 @@
             <file>file:/D:/GMC_SEG_Folder%20-%20Maven/Integsys/fund-manager/src/org/rmj/fund/manager/parameters/IncentiveBankInfo.java</file>
             <file>file:/D:/GMC_SEG_Folder%20-%20Maven/Integsys/fund-manager/src/org/rmj/fund/manager/base/Incentive.java</file>
         </group>
+        <group name="Incentive"/>
     </open-files>
 </project-private>
